@@ -1,0 +1,126 @@
+:root {
+  --color-primary: #006400;         /* Verde pinheiro */
+  --color-secondary: #FFF8DC;       /* Dourado claro */
+  --color-tertiary: #B22222;        /* Vermelho natalino */
+  --color-button: #B22222;          /* Vermelho para botões */
+  --color-button-hover: #8B0000;    /* Vermelho escuro no hover */
+  --color-text: #2F4F4F;            /* Verde escuro para texto */
+  --color-white: #FFFFFF;           /* Branco neve */
+  --color-highlight: #d4af37;       /* Dourado suave para destaque */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-image: url('assets/natalamigosecreto.png'); /* ajuste o caminho se necessário */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  max-width: 800px;
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.7); 
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.main-title {
+  font-size: 56px;
+  font-family: "Merriweather", serif;
+  font-weight: 900;
+  font-style: italic;
+  color: var(--color-tertiary);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.input-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.input-name {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #000;
+  border-radius: 25px 0 0 25px;
+  font-size: 18px;
+}
+
+.button-add {
+  background-color: #006400;
+  color: var(--color-white);
+  padding: 14px 28px;
+  border: 2px solid #000;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.button-add:hover {
+  background-color: #004d00;
+}
+
+.name-list {
+  list-style-type: none;
+  font-size: 25px;
+  color: #2F4F4F;   
+  margin: 10px 0;
+  text-align: center;
+}
+
+.result-list {
+  list-style-type: none;
+  font-size: 29px;
+  font-weight: bold;
+  color: #B22222;     
+  margin: 20px 0;
+  text-align: center;
+}
+
+.button-container {
+  margin-top: 20px;
+}
+
+.button-draw {
+  background-color: var(--color-button);
+  color: var(--color-white);
+  padding: 16px 36px;
+  font-size: 18px;
+  border: 2px solid #000;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.button-draw:hover {
+  background-color: var(--color-button-hover);
+}
